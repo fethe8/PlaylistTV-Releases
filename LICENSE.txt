@@ -1,0 +1,30 @@
+PLAYLIST TV: TERMS OF USE AND LICENSE
+
+Last updated: 26 December 2026
+
+1. A player, nothing more
+Playlist TV is a media player. It comes with no channels, films, series, playlists, subscriptions or logins, and none are sold, offered, recommended or linked to by its developer. It plays only what you add yourself.
+
+2. What you add is your responsibility
+Only add playlists and accounts that you have the right to use, and follow the laws of the place where you live. Playlist TV is not made for, and must not be used for, watching or sharing content without the permission of the people who own it. The developer does not control, check or host anything you add, and has no link with any provider of playlists.
+
+3. License
+Copyright (c) 2026 the developer of Playlist TV. All rights reserved.
+You may install and use Playlist TV free of charge, for personal, non-commercial use, on any number of your own devices. You may share the link to its official release page. Without written permission you may not sell it, put it on devices offered for sale, bundle it with a playlist or subscription, publish changed versions of it, or present it as your own.
+The open-source parts inside the app stay under their own licenses, which are listed in "Open-source licenses". Nothing here limits the rights those licenses give you.
+
+4. Information from other services
+Scores and schedules come from ESPN. Posters, descriptions and guides come from the provider you add. Lists of titles come from the web pages you choose. They can be wrong, late or missing, and those services can change or stop at any time. When you add a web page as a list, check that its owner allows this use.
+
+5. Names and logos
+Every team, league, channel, film, series, service and company name or logo belongs to its owner. They appear only to say what an item is. Playlist TV is an independent app. It is not affiliated with, sponsored by or approved by any of them, including Amazon, Google, ESPN, Netflix, Rotten Tomatoes, Metacritic, TMDB, the leagues and the teams.
+Fire TV is a trademark of Amazon.com, Inc. or its affiliates. Android, Android TV, Google TV and Google Drive are trademarks of Google LLC.
+
+6. No warranty
+Playlist TV is provided as it is, without any warranty. To the extent the law allows, the developer is not liable for any loss or damage that comes from using it, or from not being able to use it. Rights that the law gives you and that cannot be waived stay yours.
+
+7. Rights holders
+Playlist TV hosts and transmits no content. For a stream, contact whoever hosts it. If something in the app itself or on its release page concerns your rights, open an issue at https://github.com/fethe8/PlaylistTV-Releases/issues and it will be looked at.
+
+8. Changes
+A new version of the app can come with new terms. The date at the top says when they last changed.
