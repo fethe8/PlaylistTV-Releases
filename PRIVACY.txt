@@ -20,7 +20,7 @@ Sync
 If you turn on sync, your devices exchange data directly over your own Wi-Fi, or through your Google Drive if you connected it. It is encrypted with your sync code. It includes your playlists and their logins, so share the code only with your own devices.
 
 Backups
-A backup file contains your playlists and their logins, and it is not encrypted. Backups can also be made automatically, and may be kept in the Download folder. Do not share a backup file.
+A backup you save contains your playlists and their logins. It is encrypted only if you chose a backup password: do not share it. The app also makes backups by itself, kept inside the app. On older devices, if you allow it, a copy goes to the Download folder, where other apps could read it. That copy is encrypted with your backup password or, without one, made without your logins. The password itself is not kept, and nobody can recover it.
 
 Deleting your data
 Uninstalling the app, or clearing its data in Android's settings, removes what it keeps. Backup files in the Download folder, and files in your Google Drive, are yours to delete.
