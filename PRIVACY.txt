@@ -1,0 +1,32 @@
+PLAYLIST TV: PRIVACY
+
+Last updated: 26 December 2026
+
+In short: no account, no advertising, no tracking. The developer receives nothing about you from the app.
+
+What stays on your device
+Your playlists and their logins, favourites, history, where you stopped, settings, what the app learned about your habits, its speed measurements and its problem report are kept on your device. The problem report goes to nobody unless you send it yourself.
+
+What the app connects to
+- The providers and links you add. Your login is sent to them, because that is how those services work. If a provider's address starts with http, not https, that connection is not encrypted.
+- The servers that hold the posters and logos shown on screen, often TMDB's or your provider's.
+- ESPN, for scores and schedules, when Sports or your teams are used.
+- The web pages you add as movie or series lists.
+- GitHub, to look for and download new versions of the app.
+- Google Drive, only if that option is available and you connect it. The app can then see only the files it made itself.
+As with any website, each of these sees your device's internet address and handles it under its own privacy policy.
+
+Sync
+If you turn on sync, your devices exchange data directly over your own Wi-Fi, or through your Google Drive if you connected it. It is encrypted with your sync code. It includes your playlists and their logins, so share the code only with your own devices.
+
+Backups
+A backup file contains your playlists and their logins, and it is not encrypted. Backups can also be made automatically, and may be kept in the Download folder. Do not share a backup file.
+
+Deleting your data
+Uninstalling the app, or clearing its data in Android's settings, removes what it keeps. Backup files in the Download folder, and files in your Google Drive, are yours to delete.
+
+Permissions
+Internet and network state: to play and refresh. Notifications: for playback. Installing apps: only to install an update you accept. Storage, on older devices only: for backups.
+
+Questions
+Open an issue at https://github.com/fethe8/PlaylistTV-Releases/issues. Issues are public: never write a login or a playlist link there.
